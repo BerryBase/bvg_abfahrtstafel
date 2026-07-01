@@ -1,0 +1,13 @@
+# Wi-Fi credentials for the BVG/VBB departure tracker.
+#
+# Setup:
+#   1. Copy this file to "settings.toml" (in the same directory / on the CIRCUITPY drive).
+#   2. Replace the placeholder values below with your own network name and password.
+#
+# Notes:
+#   - settings.toml is git-ignored so your real password is never committed.
+#   - CircuitPython reads these automatically at boot; code.py accesses them via os.getenv().
+#   - Keep the quotes around the values.
+
+CIRCUITPY_WIFI_SSID="your-network-name"
+CIRCUITPY_WIFI_PASSWORD="your-network-password"

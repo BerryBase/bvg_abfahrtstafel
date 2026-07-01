@@ -1,0 +1,18 @@
+# Wi-Fi credentials — never commit the real file. Use settings.toml.example as a template.
+settings.toml
+
+# Python / CircuitPython artifacts
+__pycache__/
+*.pyc
+
+# Device-specific auto-generated file (contains board UID/MAC)
+boot_out.txt
+
+# macOS / editor cruft
+.DS_Store
+.Trashes
+.fseventsd
+.metadata_never_index
+
+# Local backup of the previous (v6 API) firmware
+code.py.*.bak
